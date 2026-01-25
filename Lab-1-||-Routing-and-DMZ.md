@@ -1,7 +1,3 @@
-
-
-****
-
 # syslog
 
 Syslog is a way for computers, routers, and firewalls to send event messages, or logs, to a central location. In this lab, we use it to send a test message from the web01 vm to the log01 vm
@@ -24,3 +20,9 @@ We centered mainly around the commands configure, commit, and save. **configure*
 |show interfaces|showed the interfaces that were on my fw vm|
 |set/delete interfaces ethernet eth(x) address [IPADDRESS/NETMASK]|Either adding or removing an address to a specific interface|
 |set/delete interfaces ethernet eth(x) description [x]|sets the description|
+
+****
+
+# Network Diagram
+
+<img width="833" height="730" alt="{AB9CDBCF-4A36-4957-82A5-01DCF9E84614}" src="https://github.com/user-attachments/assets/570e319a-9aa8-41f4-a94d-6f4cc0a77c78" />
