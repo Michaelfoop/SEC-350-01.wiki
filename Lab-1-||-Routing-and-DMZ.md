@@ -1,3 +1,7 @@
+
+
+****
+
 # syslog
 
 Syslog is a way for computers, routers, and firewalls to send event messages, or logs, to a central location. In this lab, we use it to send a test message from the web01 vm to the log01 vm
