@@ -11,11 +11,11 @@ Going into **/etc/rsyslog.conf** via nano, scroll down until you find this line 
 <br>
 
 <img width="901" height="640" alt="image" src="https://github.com/user-attachments/assets/bbdcc5a2-11ed-4175-a7a8-802ffcd0fe24" />
-
+<br>
 <br>
 This will add time to the logs
 <br>
-
+<br>
 <img width="693" height="99" alt="image" src="https://github.com/user-attachments/assets/7d1cdb3f-7e21-42ff-b6e0-0051cc2146ed" />
 
 
