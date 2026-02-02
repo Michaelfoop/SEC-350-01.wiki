@@ -35,7 +35,24 @@ This will add time to the logs
 
 ****
 
+# rsyslog
+
+## New drop in file configuration
+<br>
+In order to drop in a file (in log01), I went into 
+
+
 # VYOS
+
+## Password Change
+<br>
+In order to change the password, I opened conf and typed this command
+<br>
+
+
+```
+set system login user <username> authentication plaintext-password <new_password>
+```
 
 
 ## Logging authpriv messages
@@ -47,3 +64,4 @@ I adjusted the VyOS config to send authentication messages from fw1 to log01. In
 ```
 set system syslog remote 172.16.50.5 facility authpriv level info
 ```
+
