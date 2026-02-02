@@ -40,14 +40,6 @@ This will add time to the logs
 
 ## Logging authpriv messages
 
-```
-vyos@fw1-michael:"$ conf
-[edit]
-vyos@fw1-michael# set system syslog remote 172.16.50.5 facility authpriv level info
-[edit]
-vyos@fw1-michael# commit
-[edit]
-vyos@fw1-michael# save
-[edit]
-vyos@fw1-michael# exit
+```bash
+set system syslog remote 172.16.50.5 facility authpriv level info
 ```
