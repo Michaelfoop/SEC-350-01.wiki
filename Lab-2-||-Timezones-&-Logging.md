@@ -39,8 +39,15 @@ This will add time to the logs
 
 ## New drop in file configuration
 <br>
-In order to drop in a file (in log01), I went into 
+In order to drop in a file (in log01), I went into the /etc/rsyslog.d directory and used wget to bring in a file from a specific github
+<br>
 
+```
+sudo wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf
+```
+
+<br>
+This creates a file with all the contents from that webpage, rather than me typing it all in manually
 
 # VYOS
 
