@@ -32,7 +32,3 @@ This will add time to the logs
 <br>
 <img width="818" height="165" alt="image" src="https://github.com/user-attachments/assets/0b59a482-ee1b-4583-8d11-6f568d70e10c" />
 
-****
-
-
-# Stuff
