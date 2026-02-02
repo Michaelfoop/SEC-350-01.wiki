@@ -44,4 +44,5 @@ I adjusted the VyOS config to send authentication messages from fw1 to log01. In
 <br>
 ```
 set system syslog remote 172.16.50.5 facility authpriv level info
+
 ```
