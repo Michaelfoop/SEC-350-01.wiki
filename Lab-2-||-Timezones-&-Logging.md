@@ -39,7 +39,9 @@ This will add time to the logs
 
 
 ## Logging authpriv messages
-
-```bash
+<br>
+I adjusted the VyOS config to send authentication messages from fw1 to log01. In order to do that, I opened conf in vyos and set this command
+<br>
+```
 set system syslog remote 172.16.50.5 facility authpriv level info
 ```
