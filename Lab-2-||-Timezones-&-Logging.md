@@ -47,5 +47,3 @@ dddd
 set system syslog remote 172.16.50.5 facility authpriv level info
 dddd
 dddd
-dddd
-```
