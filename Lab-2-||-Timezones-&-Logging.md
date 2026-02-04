@@ -1,6 +1,6 @@
 # Network Diagram Updated
 
-<img width="916" height="869" alt="image" src="https://github.com/user-attachments/assets/3f95b103-d63a-445b-a03d-176d68032370" />
+<img width="716" height="669" alt="image" src="https://github.com/user-attachments/assets/3f95b103-d63a-445b-a03d-176d68032370" />
 
 
 ****
