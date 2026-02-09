@@ -45,5 +45,9 @@ set service dns forwarding listen-address '172.16.50.0/29'
 set service dns forwarding listen-address '172.16.150.0/24'
 set service dns forwarding system
 set system host-name 'fw1-michael'
+set system name-server '10.0.17.2'
+set system option reboot-on-upgrade-failure '5'
+set system syslog local facility all level 'info'
+set system syslog local facility local7 level 'debug'
 
 ```
