@@ -12,7 +12,7 @@ Or
 
 And then do this on mgmt01
 <img width="861" height="96" alt="image" src="https://github.com/user-attachments/assets/c4755db1-4811-4d53-8e5a-e9230debf6ca" />
-ONLY UP TO THE END OF THE HTTPS LINK, dont type the sudo bash command
+**ONLY UP TO THE END OF THE HTTPS LINK, dont type the sudo bash command**
 
 
 Put it into jump with 
