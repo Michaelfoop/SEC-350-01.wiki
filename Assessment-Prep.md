@@ -138,6 +138,7 @@ set system syslog local facility local7 level 'debug'
 
 - sudo ufw enable/status
 
+<br>
 
 # Nat Rule 13 recently added
 
