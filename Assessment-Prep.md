@@ -142,7 +142,7 @@ set system syslog local facility local7 level 'debug'
 
 # Nat Rule 13 recently added
 
-this nat rule allows for the http into the jump for practice
+**this nat rule allows for the http into the jump for practice**
 
 - set nat destination rule 13 description "http->jump"
 
@@ -155,3 +155,6 @@ this nat rule allows for the http into the jump for practice
 - set nat destination rule 13 translation address 172.16.50.4
 
 - set nat destination rule 13 translation port 80
+
+<br>
+
