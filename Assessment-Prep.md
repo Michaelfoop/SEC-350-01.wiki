@@ -138,3 +138,19 @@ set system syslog local facility local7 level 'debug'
 
 - sudo ufw enable/status
 
+
+# Nat Rule 13 recently added
+
+this nat rule allows for the http into the jump for practice
+
+- set nat destination rule 13 description "http->jump"
+
+- set nat destination rule 13 destination port 80
+
+- set nat destination rule 13 inbound-interface name eth0
+
+- set nat destination rule 13 protocol tcp
+
+- set nat destination rule 13 translation address 172.16.50.4
+
+- set nat destination rule 13 translation port 80
