@@ -125,10 +125,16 @@ set system syslog local facility local7 level 'debug'
 # nginx setup sorta
 
 -sudo apt update
+
 -sudo apt install nginx
+
 -sudo systemctl start/status nginx
+
 -sudo ufw status 			(this is like the http stuff of it)
+
 -sudo ufw app list 			(this shows what we app can enable, which will be http)
+
 -sudo ufw allow ‘Nginx HTTP’
+
 -sudo ufw enable/status
 
