@@ -1,6 +1,6 @@
 # Here it is
 
-```
+```bash
 set firewall ipv4 name DMZ-to-LAN default-action 'drop'
 set firewall ipv4 name DMZ-to-LAN enable-default-log
 set firewall ipv4 name DMZ-to-LAN rule 10 action 'accept'
@@ -92,3 +92,15 @@ set system name-server '10.0.17.2'
 traveler -> jump <br>
 ssh michael@10.0.17.126 <br>
 (Jump username)@(edge01 wan address) <br>
+
+```bash
+set nat destination rule 10 destination port 22
+set nat destination rule 10 inbound-interface name eth0
+set nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.4
+set nat destination rule 10 translation port 22
+set firewall ipv4 name WAN-to-DMZ rule 10 action accept
+set firewall ipv4 name WAN-to-DMZ rule 10 destination address 172.16.50.4
+set firewall ipv4 name WAN-to-DMZ rule 10 destination port 22
+set firewall ipv4 name WAN-to-DMZ rule 10 protocol tcp
+```
