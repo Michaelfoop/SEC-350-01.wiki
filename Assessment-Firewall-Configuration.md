@@ -87,3 +87,8 @@ set service ssh listen-address '172.16.150.2'
 set system host-name 'edge01-michael'
 set system name-server '10.0.17.2'
 ```
+
+
+traveler -> jump
+ssh michael@10.0.17.126
+(Jump username)@(edge01 wan address)
