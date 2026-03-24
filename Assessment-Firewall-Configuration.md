@@ -89,6 +89,6 @@ set system name-server '10.0.17.2'
 ```
 
 
-traveler -> jump
-ssh michael@10.0.17.126
-(Jump username)@(edge01 wan address)
+traveler -> jump <br>
+ssh michael@10.0.17.126 <br>
+(Jump username)@(edge01 wan address) <br>
